@@ -36,3 +36,7 @@ T2_RECORD=new.jsonl ...                          # a live run with this variable
 A new recording must come from one live run of the current cells: offline mode
 matches each prompt in full, memory section included, so any change to a cell
 that reaches the model needs a new recording.
+
+## License
+
+The MIT license in the repository root does not cover this folder (`tutorial2/`).

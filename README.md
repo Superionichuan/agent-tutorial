@@ -113,4 +113,5 @@ source in the mini_agent repository.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). The MIT license does not cover the `tutorial2/` folder; see
+[tutorial2/README.md](tutorial2/README.md#license).
