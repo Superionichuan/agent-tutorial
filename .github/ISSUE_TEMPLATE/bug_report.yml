@@ -1,0 +1,55 @@
+name: Bug report
+description: A notebook shows an error, or a step does not give the result its text says.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please search the existing issues first.
+        Problems with the mini_agent package itself belong in
+        [Superionichuan/mini_agent](https://github.com/Superionichuan/mini_agent/issues).
+        Do not paste an API key or a token.
+  - type: dropdown
+    id: notebook
+    attributes:
+      label: Notebook
+      options:
+        - Tutorial 1 (notebooks/agent_tutorial_colab.ipynb)
+        - Tutorial 2 (tutorial2/notebooks/agent_memory_colab.ipynb)
+        - Something else in this repository
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where you ran it
+      options:
+        - Google Colab
+        - Locally
+    validations:
+      required: true
+  - type: input
+    id: cell
+    attributes:
+      label: Cell or section
+      description: The number of the cell (count from the top of the notebook), or the section title.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected and what happened instead; paste the error text if there is one.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: The mini_agent version
+      description: The line the setup cell prints (for example `Installing mini_agent 2.0.0 ...`), if it got that far.
+  - type: textarea
+    id: anything-else
+    attributes:
+      label: Anything else
+      description: Screenshots, or what you tried.

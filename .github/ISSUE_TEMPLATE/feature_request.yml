@@ -1,0 +1,27 @@
+name: Suggestion or question
+description: A part of a tutorial that is unclear, or that you would like to see changed.
+title: "[idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us where a tutorial lost you, or what you would like to see added. Small, concrete
+        suggestions are easiest to act on.
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: The notebook, the cell or section, and what you were trying to do.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: What would have helped, or a real example you would like to see the tutorial use.
+  - type: input
+    id: version
+    attributes:
+      label: The mini_agent version
+      description: The line the setup cell prints (for example `Installing mini_agent 2.0.0 ...`), if you ran it.

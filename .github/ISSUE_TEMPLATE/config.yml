@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: mini_agent (the package the Tutorial 1 notebook uses)
+    url: https://github.com/Superionichuan/mini_agent/issues
+    about: Bugs and requests about the mini_agent package itself belong in the mini_agent repository.
